@@ -27,16 +27,11 @@ type Trainee = {
 
 const TRAINEES: Trainee[] = [
   { id: 1, name: "Ademola Adeshola Jennifer", track: "Virtualization", done: 5, att: 96, last: "Submitted Credit basics quiz", when: "Today" },
-  { id: 2, name: "Adesanya Ayomide Inioluwa", track: "SQL", done: 6, att: 100, last: "Led the digital channels workshop", when: "Today" },
-  { id: 3, name: "Akanni Qudus Olorunwa", track: "UI/UX", done: 4, att: 88, last: "Completed KYC and compliance module", when: "Yesterday" },
-  { id: 4, name: "Ogunjirin Oluwasotun Goodness", track: "Emotional Intelligence", done: 3, att: 72, last: "Attended customer service role-play", when: "2 days ago" },
-  { id: 5, name: "Ozigis Rabiu", track: "Banking technology", done: 5, att: 94, last: "Scored 92% on account operations test", when: "Yesterday" },
-  { id: 6, name: "Popoola Favour Taiwo", track: "Digital Analytics", done: 4, att: 90, last: "Submitted loan case study", when: "Today" },
-  { id: 7, name: "Uzama Deborah Osagie", track: "Digital Banking", done: 6, att: 98, last: "Finished fraud awareness course", when: "Today" },
-  { id: 8, name: "Stephen Alfred Joshua", track: "Compliance", done: 2, att: 65, last: "Missed Tuesday session, makeup booked", when: "3 days ago" },
-  { id: 9, name: "Olugbade Tomisin Marvelous", track: "Retail Banking", done: 4, att: 92, last: "Posted capstone proposal draft", when: "Yesterday" },
-  { id: 10, name: "Olo Favour Sylvester", track: "Project Management", done: 5, att: 85, last: "Joined mobile banking lab", when: "2 days ago" },
-];
+  { id: 2, name: "Gaawa Barinem Moses", track: "SQL", done: 6, att: 100, last: "Led the digital channels workshop", when: "Today" },
+  { id: 3, name: "Rabiu Ozigis", track: "UI/UX", done: 4, att: 88, last: "Completed KYC and compliance module", when: "Yesterday" },
+  { id: 4, name: "Kelechi OkoroMike Lawrence", track: "Emotional Intelligence", done: 3, att: 72, last: "Attended customer service role-play", when: "2 days ago" },
+  { id: 5, name: "Oladipupo Olawale Daniel", track: "Banking technology", done: 5, att: 94, last: "Scored 92% on account operations test", when: "Yesterday" }
+  ];
 // -----------------------------------------
 
 type SortKey = "name" | "prog" | "att";
